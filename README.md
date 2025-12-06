@@ -15,4 +15,6 @@ This repository currently serves as the placeholder for the official implementat
 * **Dataset:** The **DForest-VL** dataset will be hosted on HuggingFace Datasets under the **CC-BY 4.0** license. The direct link will be added here upon publication.
 
 ## 📅 Release Timeline
-* **Full Code & Data Release:** Upon Acceptance (Estimated Q1 2026)
+* **Full Code & Data Release:** The repository is currently initialized with documentation and license files; the full code
+artifacts and dataset will be publicly available immediately upon acceptance to ensure version control
+stability. (Estimated Q1 2026)
